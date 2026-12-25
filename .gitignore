@@ -1,0 +1,10 @@
+build/
+deploy/
+*.nso
+*.npdm
+*.elf
+*.map
+*.bin
+__pycache__/
+backup/
+CLAUDE_CONTEXT.md
